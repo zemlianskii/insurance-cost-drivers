@@ -62,7 +62,7 @@ The data is semi-synthetic, BMI is an imperfect health measure, and the results 
 ## How to run
 
 1. Put `analysis.R` and `insurance.csv` in the same folder (or open the folder as an RStudio project).
-2. Run `analysis.R`. It installs any missing packages automatically. Section 9 of the script saves the three figures below into `images/`.
+2. Run `analysis.R`. It installs any missing packages automatically. Section 9 of the script saves the three figures shown above into `images/`.
 
 **Packages:** `car`, `lmtest`, `sandwich`, `stargazer` (R 4.6)
 
